@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fearpreneur | Move Forward Anyway</title>
+<meta name="description" content="The fear is real. So is your ability to move through it. For anyone wanting to launch, buy, or build their own business.">
+<meta property="og:title" content="Fearpreneur | Move Forward Anyway">
+<meta property="og:description" content="The fear is real. So is your ability to move through it. For anyone wanting to launch, buy, or build their own business.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.fearpreneur.com">
+<meta name="theme-color" content="#071733">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23071733'/%3E%3Cpath d='M22 12h26l-2 8H30l-2 8h14l-2 8H26l-4 16h-9z' fill='%23fff'/%3E%3Cpath d='M8 55l40-3' stroke='%23f7a325' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M46 46l10 5-9 6z' fill='%23f2711c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,300;1,800&family=Inter:wght@400;500;600&family=Libre+Baskerville:ital@1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#071733; --navy-2:#0b2147; --white:#ffffff; --muted:#b9c3d6;
+    --gold:#f7b733; --orange:#f2711c; --blue:#2f7fd6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    min-height:100vh; color:var(--white); background:var(--navy);
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    display:flex; flex-direction:column; overflow-x:hidden; position:relative;
+  }
+  /* background: dark field, blue on the left, warm light on the right */
+  .bg{position:fixed; inset:0; z-index:0; pointer-events:none;
+    background:
+      radial-gradient(60% 55% at 88% 78%, rgba(242,113,28,.38), transparent 60%),
+      radial-gradient(28% 30% at 90% 70%, rgba(247,183,51,.30), transparent 65%),
+      radial-gradient(55% 60% at 0% 85%, rgba(47,127,214,.28), transparent 60%),
+      linear-gradient(180deg, #06132b 0%, var(--navy) 45%, var(--navy-2) 100%);
+  }
+  .waves{position:fixed; left:0; right:0; bottom:0; width:100%; height:42vh; z-index:0; pointer-events:none}
+  .door{position:fixed; right:7vw; bottom:21vh; width:clamp(38px,5vw,70px); height:clamp(70px,9vw,128px);
+    z-index:0; pointer-events:none; border:2px solid rgba(255,240,210,.9);
+    background:linear-gradient(180deg, #fff6e2, #ffd27a 70%, #f7a325);
+    box-shadow:0 0 40px 12px rgba(247,163,37,.55), 0 0 120px 40px rgba(242,113,28,.35);
+    transform:perspective(300px) rotateY(-18deg); border-radius:2px; opacity:.95}
+  main{position:relative; z-index:1; flex:1; display:flex; flex-direction:column;
+    align-items:center; justify-content:center; text-align:center; padding:56px 24px 32px}
+  .wordmark{font-family:Montserrat,sans-serif; font-style:italic; letter-spacing:-.01em;
+    font-size:clamp(40px, 9vw, 104px); line-height:1; white-space:nowrap}
+  .wordmark .fear{font-weight:300}
+  .wordmark .preneur{font-weight:800}
+  .arrow{display:block; width:min(92%, 720px); height:auto; margin:14px auto 0}
+  .tagline{font-family:"Libre Baskerville",Georgia,serif; font-style:italic;
+    font-size:clamp(20px, 3.4vw, 34px); margin-top:22px}
+  .lede{max-width:620px; margin:28px auto 0; color:var(--muted);
+    font-size:clamp(16px, 2vw, 19px); line-height:1.6}
+  .lede strong{color:var(--white); font-weight:600}
+  .cta{display:inline-flex; align-items:center; gap:12px; margin-top:34px;
+    padding:16px 30px; border-radius:999px; text-decoration:none; color:#1a0d00;
+    font-weight:600; font-size:17px;
+    background:linear-gradient(90deg, var(--gold), var(--orange));
+    box-shadow:0 10px 30px rgba(242,113,28,.35); transition:transform .15s ease, box-shadow .15s ease}
+  .cta:hover{transform:translateY(-2px); box-shadow:0 14px 38px rgba(242,113,28,.5)}
+  .cta:focus-visible{outline:3px solid #fff; outline-offset:4px}
+  .cta svg{width:20px; height:20px}
+  .note{margin-top:16px; color:var(--muted); font-size:14px}
+  .contact{margin-top:30px; font-size:15px; color:var(--muted)}
+  .contact a{color:var(--white); text-decoration:none; border-bottom:1px solid rgba(255,255,255,.35)}
+  .contact a:hover{border-color:var(--gold)}
+  footer{position:relative; z-index:1; text-align:center; padding:20px; font-size:13px; color:#7f8ba3}
+  .cta .short{display:none}
+  @media (max-width:640px){ .door{display:none} .waves{height:30vh} .cta .long{display:none} .cta .short{display:inline} }
+  @media (prefers-reduced-motion:reduce){ .cta{transition:none} }
+</style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <svg class="waves" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="w1" x1="0" x2="1"><stop offset="0" stop-color="#2f7fd6" stop-opacity=".55"/><stop offset=".55" stop-color="#2f7fd6" stop-opacity=".08"/><stop offset="1" stop-color="#f2711c" stop-opacity=".9"/></linearGradient>
+      <linearGradient id="w2" x1="0" x2="1"><stop offset="0" stop-color="#0d2a57" stop-opacity=".9"/><stop offset=".6" stop-color="#0d2a57" stop-opacity=".5"/><stop offset="1" stop-color="#f7a325" stop-opacity=".55"/></linearGradient>
+    </defs>
+    <path d="M0 150 C 300 230, 600 330, 900 300 S 1300 190, 1440 200 L1440 400 L0 400Z" fill="url(#w2)"/>
+    <path d="M0 120 C 320 200, 620 320, 940 290 S 1300 175, 1440 182" fill="none" stroke="url(#w1)" stroke-width="3"/>
+    <path d="M0 175 C 340 250, 640 360, 960 330 S 1310 215, 1440 222" fill="none" stroke="url(#w1)" stroke-width="2" opacity=".7"/>
+  </svg>
+  <div class="door" aria-hidden="true"></div>
+
+  <main>
+    <h1 class="wordmark" aria-label="Fearpreneur"><span class="fear">FEAR</span><span class="preneur">PRENEUR</span></h1>
+    <svg class="arrow" viewBox="0 0 720 28" aria-hidden="true">
+      <defs><linearGradient id="ar" x1="0" x2="1">
+        <stop offset="0" stop-color="#8fb4e8" stop-opacity="0"/>
+        <stop offset=".25" stop-color="#cfd8e6"/>
+        <stop offset=".55" stop-color="#f7b733"/>
+        <stop offset="1" stop-color="#f2711c"/>
+      </linearGradient></defs>
+      <path d="M0 18 L690 13" stroke="url(#ar)" stroke-width="5" stroke-linecap="round"/>
+      <path d="M676 2 L718 13 L678 26 L686 13 Z" fill="#f2711c"/>
+    </svg>
+    <p class="tagline">Move Forward Anyway</p>
+
+    <p class="lede">The fear is real. <strong>So is your ability to move through it.</strong><br>
+      For anyone wanting to launch, buy, or build their own business.</p>
+
+    <a class="cta" href="https://www.linkedin.com/company/fearpreneur" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      <span class="long">Follow Fearpreneur on LinkedIn</span><span class="short">Follow us on LinkedIn</span>
+    </a>
+    <p class="note">Our full site is on its way. Until then, we post on LinkedIn every weekday, with a newsletter every Wednesday.</p>
+
+    <p class="contact">Questions or collaborations: <a href="mailto:contact@fearpreneur.com">contact@fearpreneur.com</a></p>
+  </main>
+
+  <footer>&copy; 2026 Fearpreneur. All rights reserved.</footer>
+</body>
+</html>
